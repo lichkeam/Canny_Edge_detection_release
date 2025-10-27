@@ -1,0 +1,18 @@
+import os
+
+
+base_dir = r""
+pkg_dir = os.path.join(base_dir, "edge_detection")
+
+
+os.makedirs(pkg_dir, exist_ok=True)
+
+
+files = ["__init__.py", "conv.py", "gaussian.py", "sobel.py", 
+         "nms.py", "hysteresis.py", "pipeline.py", "visualize.py"]
+
+
+for f in files:
+    path = os.path.join(pkg_dir, f)
+    with open(path, "w") as fp:
+        pass  
